@@ -1,5 +1,7 @@
 # 🧠 Students' Mental Health – SQL Analysis
 
+**English** · [Deutsch](README.de.md)
+
 This project analyzes how the **length of stay** impacts the **mental health scores** (PHQ-9, SCS, ASISS) of international students.
 
 ## 📌 What the project is
@@ -32,3 +34,4 @@ FROM students
 WHERE inter_dom = 'Inter'
 GROUP BY stay
 ORDER BY stay DESC;
+```
